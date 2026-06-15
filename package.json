@@ -1,0 +1,63 @@
+{
+  "name": "weather-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "prepare": "simple-git-hooks",
+    "lint": "concurrently \"pnpm run lint:editor\" \"pnpm run lint:files\" \"pnpm run lint:js\" \"pnpm run lint:format\"",
+    "lint:editor": "editorconfig-checker --exclude 'node_modules|dist|pnpm-lock.yaml'",
+    "lint:files": "ls-lint",
+    "lint:js": "eslint .",
+    "lint:format": "prettier --check .",
+    "format": "prettier --write ."
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm run lint"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "5.101.0",
+    "@tanstack/react-query-devtools": "5.101.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-hook-form": "7.79.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@ls-lint/ls-lint": "2.3.1",
+    "@stylistic/eslint-plugin": "5.10.0",
+    "@types/node": "^24.12.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@typescript-eslint/eslint-plugin": "8.61.0",
+    "@typescript-eslint/parser": "8.61.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "autoprefixer": "10.5.0",
+    "concurrently": "10.0.3",
+    "editorconfig-checker": "6.1.1",
+    "eslint": "^9.39.2",
+    "eslint-import-resolver-typescript": "4.4.4",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-jsdoc": "62.7.1",
+    "eslint-plugin-perfectionist": "5.6.0",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "eslint-plugin-require-explicit-generics": "1.0.0",
+    "eslint-plugin-sonarjs": "4.0.1",
+    "eslint-plugin-unicorn": "63.0.0",
+    "globals": "^17.4.0",
+    "jiti": "2.6.1",
+    "lint-staged": "16.3.2",
+    "postcss": "8.5.15",
+    "prettier": "3.8.1",
+    "simple-git-hooks": "2.13.1",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.56.1",
+    "vite": "^8.0.12"
+  }
+}

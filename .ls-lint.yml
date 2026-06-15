@@ -1,0 +1,18 @@
+ls:
+  .dir: kebab-case
+  .*: kebab-case
+  .*.*: kebab-case
+  .ts: kebab-case
+  .tsx: kebab-case
+  .js: kebab-case
+  .css: kebab-case
+  .json: kebab-case
+  .yaml: kebab-case
+  .yml: kebab-case
+
+ignore:
+  - .git
+  - node_modules
+  - dist
+  - pnpm-lock.yaml
+  - README.md
